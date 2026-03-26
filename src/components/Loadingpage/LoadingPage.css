@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(36, 35, 35);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 200px;  
+}
+
+/* __balle______ */
+.bouncing{
+  width: 100px;
+  height: 100px;
+  /* applique l’animation appelée bounce
+  durée = 1 seconde */
+  animation: bounce 1s;
+  /* repeter jusqu'a infini */
+  animation-iteration-count: infinite;
+  
+   
+   
+}
+@keyframes bounce {
+  /* la balle est en haut
+elle commence à descendre
+ease-in = elle accélère en tombant
+ease-out = elle ralentit 
+*/
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(140px);
+  }
+
+  55% {
+    transform: translateY(160px);
+  }
+
+  65% {
+    transform: translateY(60px);
+  }
+
+  70% {
+    transform: translateY(100px);
+  }
+
+  85% {
+    transform: translateY(140px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ___progress bar______ */
+.progress {
+  width: 300px;
+  height: 15px;
+  background-color: aliceblue;
+  position: relative;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress .bar {
+  height: 100%;
+  background-color: rgb(205, 130, 56);
+  border-radius: 50px;
+  transition: width 0.1s linear;
+}
+@keyframes bar{
+  100%{
+    width: 100%;
+  }
+}
