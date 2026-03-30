@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import ball from "../../assets/basket_ball_ballon-removebg-preview.png"
 import "./LoadingPage.css"
 import LandingPage from '../LandingPage/LandingPage'
+import HeroSection from '../LandingPage/HeroSection/HeroSection'
 
 function LoadingPage() {
   const [count, setCount] = useState(0)
