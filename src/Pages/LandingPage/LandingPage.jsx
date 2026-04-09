@@ -1,8 +1,10 @@
 import React from 'react'
 import HeroSection from './HeroSection/HeroSection'
 import NavBar from './NavBarPage/NavBar'
-import PositionPlayer from './PositionPlayer/PositionPlayer'
 import Shedule from '../ShedulePage/Shedule'
+import ShopPage from '../Shop/ShopPage'
+import Footer from '../Footer/Footer'
+ 
  
 
 function LandingPage() {
@@ -10,8 +12,9 @@ function LandingPage() {
     <div>
       <NavBar/>
       <HeroSection/> 
-      {/* <PositionPlayer/> */}
-      <Shedule/>
+       <Shedule/>
+      <ShopPage/>
+      <Footer/>
     </div>
   )
 }

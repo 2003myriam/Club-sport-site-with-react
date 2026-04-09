@@ -83,8 +83,8 @@ function Shedule() {
       <h2>Match Schedule</h2>
       <select name="choix" id="choix" value={selectedYear}onChange={(e) => setSelectedYear(Number(e.target.value))}>
         <option value="all">all</option>
-        <option value="2025">2026</option>
-        <option value="2026" > 2025 </option>
+        <option value="2026">2026</option>
+        <option value="2025" > 2025 </option>
         <option value="2024">2024</option>
       </select>
        

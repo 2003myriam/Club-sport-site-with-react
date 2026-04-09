@@ -30,6 +30,7 @@ function LoadingPage() {
 
   // sinon on montre le loader
   return (
+    
     <div className="container">
       <img src={ball} alt="ball" className='bouncing' />
       <div className='progress'>

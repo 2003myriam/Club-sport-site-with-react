@@ -1,0 +1,50 @@
+.shopSection{
+  background-image: url(../../assets/shop.webp);
+  background-repeat: no-repeat;
+ background-size: cover;
+ height: 100vh;
+ display: flex;
+ flex-direction: column;
+align-items: end;
+justify-content:flex-end;
+color: white;
+ 
+}
+.shopsection-text{
+  margin-right: 150px;
+}
+.shopSection h1{
+  font-size: 3rem;
+  text-shadow: 10px 10px 30px red ;
+  color: rgb(0, 0, 0);
+}
+.shopSection p{
+  font-size: 3rem;
+  max-width: 400px;
+}
+.shopSection button{
+  margin-top: 20px;
+  cursor: pointer;
+  background-color: black;
+  color: red;
+  font-size: 1rem;
+  padding: 10px;
+}
+/* _grid shop____ */
+.grid-shop {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.grid-shop .card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.grid-shop .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}

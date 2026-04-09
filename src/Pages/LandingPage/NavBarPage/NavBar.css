@@ -15,7 +15,7 @@
   background-color: rgb(255, 0, 0 ,0.2);
 }
 
-ul {
+.navbar ul {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
@@ -27,7 +27,7 @@ ul {
   font-size: 1.5rem;
   text-shadow: 6px 6px 4px black;
 }
-li:hover{
+.navbar ul li:hover{
    border-bottom: 3px solid rgb(252, 7, 7);
 }
 
